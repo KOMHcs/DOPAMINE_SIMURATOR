@@ -1,0 +1,2 @@
+# DOPAMINE_SIMURATOR
+就活作品用
